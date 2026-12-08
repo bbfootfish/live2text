@@ -1,0 +1,11 @@
+# 转录与标点（开源，首次运行自动下载模型）
+funasr>=1.4
+modelscope>=1.40
+torch>=2.0
+torchaudio>=2.0
+soundfile>=0.12
+soxr>=0.5
+
+# 直播采集工具请用系统包管理器安装（不在 pip）：
+#   macOS: brew install ffmpeg yt-dlp streamlink deno
+# Linux:  sudo apt install ffmpeg && pip install -U yt-dlp streamlink

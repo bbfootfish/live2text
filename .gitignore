@@ -1,0 +1,32 @@
+# 转录产物（可能含敏感内容，绝不上传）
+output/
+*.wav
+*.mp3
+*.m4a
+*.srt
+*.vtt
+*.json
+samples/
+
+# 模型文件与缓存
+.model_cache/
+*.bin
+*.gguf
+*.pt
+*.safetensors
+.venv*/
+venv/
+
+# 凭据与 cookies
+cookies.txt
+*.cookie
+.env
+.env.*
+*.pem
+
+# Python
+__pycache__/
+*.py[cod]
+
+# 系统
+.DS_Store
